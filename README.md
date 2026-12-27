@@ -1,4 +1,5 @@
 # Running Workout Import AI
+** Disponible sur le Play Store :** https://play.google.com/store/apps/details?id=com.yannickdarlavoix.runningworkoutimport
 
 Application Android qui transforme une capture d'écran ou un texte de séance
 de course à pied en séance structurée (échauffement, fractions, récupération,
