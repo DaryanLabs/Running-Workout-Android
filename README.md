@@ -20,7 +20,7 @@ retour au calme — allures et/ou fréquence cardiaque cibles), grâce à l'IA
 2. L'IA analyse le contenu et en extrait les étapes de la séance.
 
 3. Prévisualise et modifie chaque étape avant de l'envoyer.
-<img width="540" height="1120" alt="19_app_analyser_ia-3-seances-detectees" src="https://github.com/user-attachments/assets/7ad581d7-4ffd-46bc-9a7b-f4d7949214fe" />
+<img width="323" height="665" alt="19_app_analyser_ia-3-seances-detectees" src="https://github.com/user-attachments/assets/7ad581d7-4ffd-46bc-9a7b-f4d7949214fe" />
 
 4. Crée (et planifie, si besoin) la séance directement dans Garmin Connect.
 <img width="323" height="665" alt="image" src="https://github.com/user-attachments/assets/892a9023-5734-4798-ab2f-fc01fffb85d4" />
