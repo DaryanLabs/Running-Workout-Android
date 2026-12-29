@@ -15,7 +15,7 @@ retour au calme — allures et/ou fréquence cardiaque cibles), grâce à l'IA
    partage-la depuis une autre app. 
     <img width="342" height="346" alt="image" src="https://github.com/user-attachments/assets/1632544c-cd1c-403b-924f-6f34ad148a81" />
    <img width="669" height="522" alt="image" src="https://github.com/user-attachments/assets/1e7e15db-fb54-4f25-89f5-9a1b84c3fa7e" />
-<img width="540" height="1120" alt="18_app_analyser_texte-colle-annonce-club" src="https://github.com/user-attachments/assets/c0c00f45-5681-486e-911e-7a9b0c6054e9" />
+<img width="323" height="665" alt="18_app_analyser_texte-colle-annonce-club" src="https://github.com/user-attachments/assets/c0c00f45-5681-486e-911e-7a9b0c6054e9" />
 
 2. L'IA analyse le contenu et en extrait les étapes de la séance.
 
